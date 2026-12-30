@@ -3,6 +3,7 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.8%2B-5C3EE8?logo=opencv&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-00C853?logo=github)](https://tanayprobo.github.io/cv-optical-flow-field/)
 
 > **Dense Farneback optical flow vector-field and HSV motion-direction visualizer.**
 
@@ -13,6 +14,13 @@ Category: **Motion, Tracking & Physics**
 - Real-time Farneback dense optical flow computation
 - Toggle between crisp motion vector arrows and HSV color wheel flow map
 - Reports peak and average motion magnitude live
+
+
+## Live Web Deployment
+
+Run directly in your browser (webcam, image upload, or built-in animated demo — zero install):
+
+👉 **https://tanayprobo.github.io/cv-optical-flow-field/**
 
 ## Installation
 
